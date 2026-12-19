@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: vormelivo
+    runtime: static
+    buildCommand: echo "Vormelivo static preview"
+    staticPublishPath: ./public
+    autoDeployTrigger: commit
