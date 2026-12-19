@@ -1,0 +1,12 @@
+[build]
+  publish = "public"
+  # Use the site's production origin for social previews, including on custom domains.
+  command = '''
+    node -e '
+      const fs = require("node:fs");
+      const file = "public/index.html";
+      const origin = new URL(process.env.URL).origin;
+      const html = fs.readFileSync(file, "utf8");
+      fs.writeFileSync(file, html.replaceAll("https://vormelivo.onrender.com", origin));
+    '
+  '''
