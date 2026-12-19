@@ -1,10 +1,155 @@
 <!doctype html>
-<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Vormelivo maakt social media concepten voor lokale ondernemers. Bekijk onze voorbeeldpakketten."><title>Vormelivo — Social content for small businesses</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#16372b;font:16px/1.6 system-ui,sans-serif}main,header,footer{max-width:1120px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:30px;font-weight:850;letter-spacing:-.07em}nav a{margin-left:15px}a{color:inherit}h1{font-size:clamp(44px,7vw,86px);line-height:1.04;letter-spacing:-.06em;max-width:850px;margin:20px 0}h2{font-size:35px;letter-spacing:-.035em;line-height:1.12}h3{margin:0;font-size:23px}.hero{padding:55px 0 45px}.tag{display:inline-block;background:#dce7d7;padding:7px 14px;border-radius:30px;font-size:13px;font-weight:650}.intro{font-size:20px;max-width:650px;color:#405a4f}.btn{display:inline-block;background:#174b36;color:white;text-decoration:none;padding:14px 22px;border-radius:9px;font-weight:650}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:white;border:1px solid #d5dbd1;border-radius:18px;padding:24px}.card.feature{border:2px solid #287250}.price{font-size:38px;letter-spacing:-.04em;font-weight:760;margin:10px 0}.muted{color:#50665a}.example{background:#173f2f;color:#f8f6ef;border-radius:22px;padding:30px;margin:35px 0}.example p{max-width:680px}.example .btn{background:#f8f6ef;color:#173f2f}.notice{border-left:4px solid #557a60;padding:8px 18px;background:#edf0e7}footer{border-top:1px solid #d5dbd1;font-size:14px}.lang{background:transparent;border:1px solid #446653;padding:7px 12px;border-radius:8px;color:inherit;cursor:pointer}body[data-lang=nl] [lang=en],body[data-lang=en] [lang=nl]{display:none}
-</style></head>
-<body data-lang="nl"><header><span class="brand">vormelivo.</span><button class="lang" id="language" type="button" aria-label="Switch language">EN</button></header><main>
-<div lang="nl"><section class="hero"><span class="tag">Voor lokale ondernemers · Preview</span><h1>Meer ideeën.<br>Minder contentstress.</h1><p class="intro">Social media teksten, publicatiekalenders en visuele ideeën, afgestemd op jouw onderneming.</p><a class="btn" href="#sample">Bekijk gratis salonvoorbeeld</a></section><h2>Jouw contentpakket</h2><div class="grid"><article class="card"><h3>Starter</h3><div class="price">€19</div><p>7 conceptteksten met visuele ideeën.</p></article><article class="card feature"><h3>Growth</h3><div class="price">€29</div><p>14 conceptteksten met publicatiekalender en visuele ideeën.</p></article><article class="card"><h3>Pro</h3><div class="price">€59</div><p>30 conceptteksten met kalender en campagne-ideeën.</p></article></div><p class="muted">Indicatieve prijzen. Dit is een preview; bestellen en betalen zijn nog niet beschikbaar.</p></div>
-<div lang="en"><section class="hero"><span class="tag">For small businesses · Preview</span><h1>More ideas.<br>Less content stress.</h1><p class="intro">Social media captions, posting calendars and visual concepts tailored to your business.</p><a class="btn" href="#sample">Explore a free sample</a></section><h2>Choose your content pack</h2><div class="grid"><article class="card"><h3>Starter</h3><div class="price">€19</div><p>7 caption drafts and visual concepts.</p></article><article class="card feature"><h3>Growth</h3><div class="price">€29</div><p>14 caption drafts, a posting calendar and visual concepts.</p></article><article class="card"><h3>Pro</h3><div class="price">€59</div><p>30 caption drafts, a calendar and campaign ideas.</p></article></div><p class="muted">Indicative prices. This is a preview; ordering and payments are not yet available.</p></div>
-<section class="example" id="sample"><div lang="nl"><h2>Speciaal voor kapsalons</h2><p>Bekijk 14 Nederlandstalige conceptteksten voor jouw salon. Geen verzonnen kortingen, klantreviews of claims.</p><a class="btn" href="salon-sample.csv" download>Gratis salonvoorbeeld</a></div><div lang="en"><h2>For hair salons</h2><p>Explore 14 Dutch-language caption drafts for a fictional salon.</p><a class="btn" href="salon-sample.csv" download>Free salon sample</a></div><hr><div lang="nl"><h2>Een voorproefje van Growth</h2><p>Bekijk 14 illustratieve contentideeën voor een fictieve bloemenwinkel. Het voorbeeld is Engelstalig.</p><a class="btn" href="sample.csv" download>Gratis CSV-voorbeeld</a></div><div lang="en"><h2>A taste of Growth</h2><p>Explore 14 illustrative content ideas for a fictional flower shop.</p><a class="btn" href="sample.csv" download>Free CSV sample</a></div></section>
-<div class="notice" lang="nl">Vormelivo is in ontwikkeling. Conceptteksten moeten worden gecontroleerd voor publicatie. Er worden hier geen bestellingen, betaalgegevens of contactgegevens verzameld.</div><div class="notice" lang="en">Vormelivo is in development. Drafts require review before publication. This site does not collect orders, payment details or contact details.</div></main><footer>Vormelivo · Create. Grow. Repeat.</footer><script>document.getElementById('language').addEventListener('click',function(){const next=document.body.dataset.lang==='nl'?'en':'nl';document.body.dataset.lang=next;document.documentElement.lang=next;this.textContent=next==='nl'?'EN':'NL';});</script></body></html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vormelivo — Social media voor lokale ondernemers</title>
+  <meta name="description" content="Ontdek de contentpakketten van Vormelivo voor lokale ondernemers. Bekijk gratis voorbeeldteksten, beeldideeën en een publicatiekalender voor je zaak.">
+  <meta name="theme-color" content="#003f2e">
+  <meta property="og:title" content="Vormelivo — Meer ideeën. Minder contentstress.">
+  <meta property="og:description" content="Teksten en beeldideeën voor kleine bedrijven. Bekijk 14 gratis voorbeelden voor een kapsalon of bloemenwinkel.">
+  <meta property="og:image" content="https://vormelivo.onrender.com/assets/vormelivo-crest.png">
+  <meta property="og:image:alt" content="Vormelivo">
+  <meta property="og:url" content="https://vormelivo.onrender.com/">
+  <link rel="icon" href="assets/vormelivo-crest.png" sizes="512x512">
+
+  <link rel="apple-touch-icon" href="assets/vormelivo-crest.png">
+  <link rel="preload" href="fonts/Fraunces_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="brand.css?v=2">
+  <script src="storefront.js?v=2" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 0c1.6 12 4 14.4 16 16C20 17.6 17.6 20 16 32 14.4 20 12 17.6 0 16 12 14.4 14.4 12 16 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a href="#main" class="skip"><span lang="nl">Naar inhoud</span><span lang="en">Skip to content</span></a>
+  <header class="wrap masthead">
+    <a class="brand" href="#top"><img src="assets/vormelivo-crest.png" width="64" height="64" alt="">Vormelivo</a>
+    <nav>
+      <a href="#packages"><span lang="nl">Pakketten</span><span lang="en">Packages</span></a>
+      <a href="#sample"><span lang="nl">Voorbeelden</span><span lang="en">Samples</span></a>
+      <button id="language" type="button" aria-label="Switch to English" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>
+        <span lang="nl">EN</span><span lang="en">NL</span>
+      </button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap scene">
+        <div class="pitch">
+          <p class="eyebrow"><span lang="nl">Social media voor lokale ondernemers</span><span lang="en">Social media for local businesses</span></p>
+          <h1><span lang="nl">Meer ideeën.<br><em>Minder contentstress.</em></span><span lang="en">More ideas.<br><em>Less content stress.</em></span></h1>
+          <p class="intro" lang="nl">Teksten, beeldideeën en een publicatiekalender voor je zaak. Kies je pakket en pas de teksten aan in je eigen stijl.</p>
+          <p class="intro" lang="en">Captions, visual ideas and a posting calendar for your business. Pick a pack and make the words your own.</p>
+          <div class="actions">
+            <a class="primary" href="#sample">
+              <span lang="nl">Bekijk het salonvoorbeeld</span><span lang="en">See the salon sample</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
+            </a>
+            <span class="hint"><span lang="nl">14 gratis teksten in een CSV-bestand</span><span lang="en">14 free Dutch captions in a CSV file</span></span>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="orbit" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+            <svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+            <svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+          </div>
+          <div class="jewel">
+            <img src="assets/vormelivo-crest.png" alt="Vormelivo" width="512" height="512" fetchpriority="high">
+            <div class="shine" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap packages" id="packages">
+      <div class="section-title">
+        <h2><span lang="nl">Kies je contentpakket</span><span lang="en">Choose your content pack</span></h2>
+        <p><span lang="nl">Richtprijzen per pakket</span><span lang="en">Indicative prices per pack</span></p>
+      </div>
+      <div class="plans">
+        <article>
+          <h3>Starter <span class="price">€19</span></h3>
+          <p lang="nl">7 conceptteksten met ideeën voor beeld.</p>
+          <p lang="en">7 caption drafts with visual ideas.</p>
+        </article>
+        <article class="growth">
+          <h3>Growth <svg aria-hidden="true" viewBox="0 0 32 32"><use href="#star"/></svg><span class="price">€29</span></h3>
+          <p lang="nl">14 conceptteksten, beeldideeën en een publicatiekalender.</p>
+          <p lang="en">14 caption drafts, visual ideas and a posting calendar.</p>
+        </article>
+        <article>
+          <h3>Pro <span class="price">€59</span></h3>
+          <p lang="nl">30 conceptteksten, een kalender en campagne-ideeën.</p>
+          <p lang="en">30 caption drafts, a calendar and campaign ideas.</p>
+        </article>
+      </div>
+      <p class="availability"><span lang="nl">Dit is een voorproefje. Bestellen en betalen zijn nog niet mogelijk.</span><span lang="en">This is a preview. Orders and payments are not available yet.</span></p>
+    </section>
+    <section class="examples" id="sample">
+      <div class="wrap">
+        <div class="studio"><div class="copy">
+        <p class="eyebrow"><span lang="nl">Uit het Growth-pakket</span><span lang="en">From the Growth pack</span></p>
+        <h2><span lang="nl">Een kijkje in de kalender</span><span lang="en">A look inside the calendar</span></h2>
+        <p class="explain"><span lang="nl">Blader door twee voorbeeldkalenders voor fictieve bedrijven. De salonfoto illustreert een beeldidee. In de bestanden vind je teksten en suggesties voor beeld.</span><span lang="en">Explore two calendars for fictional businesses. The salon photo illustrates a concept. Each file contains written ideas for captions and visuals.</span></p>
+        <p class="try"><span lang="nl">Probeer de voorbeeldpoll. Je keuze blijft op je apparaat.</span><span lang="en">Try the sample poll. Your choice stays on your device.</span></p>
+        </div>          <div class="phone">
+            <img class="portrait" src="assets/voorbeeld-kapsalon.webp" width="1024" height="1536" loading="lazy" alt="">
+            <div class="story" role="group" aria-labelledby="question">
+              <p class="story-label eyebrow"><span lang="nl">Kapsalon &nbsp; / &nbsp; Dag 04</span><span lang="en">Hair salon &nbsp; / &nbsp; Day 04</span></p>
+              <p id="question"><span lang="nl">Ga jij voor een subtiele verandering of een compleet nieuwe look?</span><span lang="en">Would you go for a subtle change or a completely new look?</span></p>
+              <button type="button" aria-pressed="false" disabled><span lang="nl">Subtiel</span><span lang="en">A subtle change</span></button>
+              <button type="button" aria-pressed="false" disabled><span lang="nl">Helemaal anders</span><span lang="en">A new look</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="examples-grid">
+          <article class="sample">
+            <h3><span lang="nl">Kapsalon</span><span lang="en">Hair salon</span>
+              <span class="locale"><span lang="nl">Nederlands</span><span lang="en">Dutch</span></span>
+            </h3>
+            <div class="entry" aria-live="polite" aria-atomic="true" lang="nl-NL">
+              <p class="entry-label">Dag 04 &nbsp; / &nbsp; Interactie</p>
+              <blockquote>Ga jij voor een subtiele verandering of een compleet nieuwe look?</blockquote>
+              <p class="idea">Beeldidee · Keuzepoll</p>
+            </div>
+            <div class="sample-actions">
+              <a class="download" href="salon-sample.csv" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#download"/></svg><span lang="nl">14 dagen downloaden</span><span lang="en">Download 14 days</span><small>CSV</small></a>
+            </div>
+          </article>
+          <article class="sample">
+            <h3><span lang="nl">Bloemenwinkel</span><span lang="en">Flower shop</span>
+              <span class="locale"><span lang="nl">Engels</span><span lang="en">English</span></span>
+            </h3>
+            <div class="entry" aria-live="polite" aria-atomic="true" lang="en-GB">
+              <p class="entry-label">Day 02</p>
+              <blockquote>What colors brighten your day?</blockquote>
+              <p class="idea">Visual idea · Color poll</p>
+            </div>
+            <div class="sample-actions">
+              <a class="download" href="sample.csv" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#download"/></svg><span lang="nl">14 dagen downloaden</span><span lang="en">Download 14 days</span><small>CSV</small></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a href="#top"><img src="assets/vormelivo-crest.png" width="100" height="100" loading="lazy" alt="Vormelivo"></a>
+      <p lang="nl">Controleer conceptteksten voor publicatie. Deze preview verzamelt geen bestellingen, betaalgegevens of contactgegevens.</p>
+      <p lang="en">Review drafts before publishing. This preview does not collect orders, payment details or contact information.</p>
+      <a class="profile" href="https://stripe.com/@vormelivo"><span lang="nl">Stripe-profiel</span><span lang="en">Stripe profile</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <template id="pager">
+    <div class="pager">
+      <button type="button"><span class="sr" lang="nl">Vorige dag</span><span class="sr" lang="en">Previous day</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+      <button type="button"><span class="sr" lang="nl">Volgende dag</span><span class="sr" lang="en">Next day</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+    </div>
+  </template>
+</body>
+</html>
