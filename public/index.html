@@ -15,7 +15,7 @@
 
   <link rel="apple-touch-icon" href="assets/vormelivo-crest.png">
   <link rel="preload" href="fonts/Fraunces_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="brand.css?v=2">
+  <link rel="stylesheet" href="brand.css?v=3">
   <script src="storefront.js?v=2" defer></script>
 </head>
 <body id="top">
@@ -68,26 +68,29 @@
     <section class="wrap packages" id="packages">
       <div class="section-title">
         <h2><span lang="nl">Kies je contentpakket</span><span lang="en">Choose your content pack</span></h2>
-        <p><span lang="nl">Richtprijzen per pakket</span><span lang="en">Indicative prices per pack</span></p>
+        <p><span lang="nl">Eenmalige betaling via Stripe</span><span lang="en">One-time payment via Stripe</span></p>
       </div>
       <div class="plans">
         <article>
           <h3>Starter <span class="price">€19</span></h3>
           <p lang="nl">7 conceptteksten met ideeën voor beeld.</p>
           <p lang="en">7 caption drafts with visual ideas.</p>
+          <a class="purchase" href="https://buy.stripe.com/cNi4gygzm8Jqb8U9Xqe7m01" aria-describedby="order-info"><span lang="nl">Bestel Starter</span><span lang="en">Buy Starter</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
         </article>
         <article class="growth">
           <h3>Growth <svg aria-hidden="true" viewBox="0 0 32 32"><use href="#star"/></svg><span class="price">€29</span></h3>
           <p lang="nl">14 conceptteksten, beeldideeën en een publicatiekalender.</p>
           <p lang="en">14 caption drafts, visual ideas and a posting calendar.</p>
+          <a class="purchase" href="https://buy.stripe.com/8x2aEWgzmbVC5OAglOe7m02" aria-describedby="order-info"><span lang="nl">Bestel Growth</span><span lang="en">Buy Growth</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
         </article>
         <article>
           <h3>Pro <span class="price">€59</span></h3>
           <p lang="nl">30 conceptteksten, een kalender en campagne-ideeën.</p>
           <p lang="en">30 caption drafts, a calendar and campaign ideas.</p>
+          <a class="purchase" href="https://buy.stripe.com/6oU28q96U1gY6SE2uYe7m03" aria-describedby="order-info"><span lang="nl">Bestel Pro</span><span lang="en">Buy Pro</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
         </article>
       </div>
-      <p class="availability"><span lang="nl">Dit is een voorproefje. Bestellen en betalen zijn nog niet mogelijk.</span><span lang="en">This is a preview. Orders and payments are not available yet.</span></p>
+      <p class="availability" id="order-info"><span lang="nl">Je ziet het totaalbedrag bij Stripe vóór je betaalt. Gebruik een e-mailadres waarop we je kunnen bereiken voor de briefing en de levering van je pakket op maat. Je ontvangt geen directe download.</span><span lang="en">Stripe shows the total before you pay. Use an email address where we can reach you for your brief and deliver your custom pack. This is not an instant download.</span></p>
     </section>
     <section class="examples" id="sample">
       <div class="wrap">
@@ -140,8 +143,8 @@
   <footer>
     <div class="wrap foot">
       <a href="#top"><img src="assets/vormelivo-crest.png" width="100" height="100" loading="lazy" alt="Vormelivo"></a>
-      <p lang="nl">Controleer conceptteksten voor publicatie. Deze preview verzamelt geen bestellingen, betaalgegevens of contactgegevens.</p>
-      <p lang="en">Review drafts before publishing. This preview does not collect orders, payment details or contact information.</p>
+      <p lang="nl">Controleer conceptteksten voor publicatie. Stripe verwerkt je betaling.</p>
+      <p lang="en">Review drafts before publishing. Stripe processes your payment.</p>
       <a class="profile" href="https://stripe.com/@vormelivo"><span lang="nl">Stripe-profiel</span><span lang="en">Stripe profile</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
     </div>
   </footer>

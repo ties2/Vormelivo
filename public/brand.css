@@ -255,3 +255,13 @@ body{background:#00130a}
  .plans article{transition:transform .32s ease}
  .plans article:hover{transform:translateY(-5px)}
 }
+
+.plans article{display:flex;flex-direction:column}
+.plans p{margin-bottom:24px}
+.purchase{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;border:1px solid var(--deep);padding:13px 21px;border-radius:32px;text-decoration:none;font-weight:700;transition:background .2s,color .2s}
+.purchase svg{transform:rotate(-35deg)}
+.growth .purchase{background:var(--deep);color:var(--cream)}
+.purchase:hover,.purchase:focus-visible{background:var(--jade);border-color:var(--jade);color:white}
+@media(max-width:530px){nav a:first-child{display:inline;font-size:.8rem}nav{gap:10px}#language{padding:9px 10px}}
+@media(max-width:380px){.brand img{width:32px}.brand{font-size:20px;gap:4px}#language svg{display:none}}
+@media(prefers-reduced-motion:reduce){.purchase{transition:none}}
